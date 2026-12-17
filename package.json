@@ -1,0 +1,16 @@
+{
+  "name": "orbitpay-agent",
+  "version": "0.1.0",
+  "description": "Budget-capped Stellar payments for autonomous AI agents: per-tx and daily caps, recipient allowlist, memo requirement, audit log.",
+  "main": "src/agentpay.js",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node cli.js demo"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  }
+}
